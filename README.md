@@ -113,18 +113,6 @@ Example recommendation request:
 cd frontend
 npm run build
 ```
+<img width="1828" height="953" alt="Screenshot 2026-05-17 072540" src="https://github.com/user-attachments/assets/18f2866b-d92d-445f-b9b2-fd4fec75b82f" />
 
-## Push To GitHub
 
-After creating an empty GitHub repository, connect it and push:
-
-```powershell
-git remote add origin https://github.com/YOUR-USERNAME/movie-recommendation-system.git
-git branch -M main
-git push -u origin main
-```
-
-## Notes
-
-- `.env` files are ignored and should not be committed.
-- Keep `movies.pkl` and `similarity.pkl` in the `backend/` folder because the backend uses them for recommendations.
